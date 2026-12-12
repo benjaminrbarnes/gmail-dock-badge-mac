@@ -37,8 +37,7 @@ Bump `version` in `extension/manifest.json` for every update.
   Not affiliated with Google. Gmail is a trademark of Google LLC.
 
 - **Icon:** `extension/icons/icon128.png`
-- **Screenshots:** at least one, 1280×800 or 640×400 PNG/JPEG. A Dock with the
-  badge on the Gmail icon, plus the README's setup steps.
+- **Screenshots:** `docs/store-screenshot-1280x800.png`
 - **Small promo tile** (440×280): optional.
 
 ## Privacy practices tab
