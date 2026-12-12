@@ -25,6 +25,10 @@
   function update() {
     const n = readInboxCount();
     if (n === null || n === last) return;
+    // Count went up after the first reading: new mail. Ask for a Dock bounce.
+    if (last !== undefined && n > last) {
+      chrome.runtime.sendMessage({ type: "new-mail" }).catch(() => {});
+    }
     last = n;
     const p = n > 0 ? navigator.setAppBadge(n) : navigator.clearAppBadge();
     p.catch(() => {}); // not running as an installed app: nothing to badge
