@@ -22,6 +22,11 @@
   }
 
   let last;
+  function apply(n) {
+    const p = n > 0 ? navigator.setAppBadge(n) : navigator.clearAppBadge();
+    p.catch(() => {}); // not running as an installed app: nothing to badge
+  }
+
   function update() {
     const n = readInboxCount();
     if (n === null || n === last) return;
@@ -30,8 +35,7 @@
       chrome.runtime.sendMessage({ type: "new-mail" }).catch(() => {});
     }
     last = n;
-    const p = n > 0 ? navigator.setAppBadge(n) : navigator.clearAppBadge();
-    p.catch(() => {}); // not running as an installed app: nothing to badge
+    apply(n);
   }
 
   new MutationObserver(update).observe(document.documentElement, {
@@ -41,6 +45,11 @@
     attributes: true,
     attributeFilter: ["aria-label"],
   });
-  setInterval(update, 15000); // safety net if the observer misses a change
+  // Every 15 s: catch anything the observer missed, and reapply the badge,
+  // because macOS drops Dock badges when the Dock restarts.
+  setInterval(() => {
+    update();
+    if (last !== undefined) apply(last);
+  }, 15000);
   update();
 })();

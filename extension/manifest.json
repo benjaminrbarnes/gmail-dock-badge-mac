@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Unread Dock Badge for Gmail (Mac)",
   "short_name": "Gmail Dock Badge",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Shows your Gmail unread count on the Gmail app's Mac Dock icon and bounces it when new mail arrives. Nothing leaves your Mac.",
   "homepage_url": "https://github.com/benjaminrbarnes/gmail-dock-badge-mac",
   "icons": {
