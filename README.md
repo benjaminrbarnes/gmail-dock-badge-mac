@@ -33,27 +33,72 @@ Or from this repo:
 Quit the Gmail app (⌘Q) and open it again. The badge shows within a few
 seconds.
 
-## Make the Dock icon bounce
+## Checklist: badge, bounce and banners
 
-The bounce works out of the box once the extension is installed. Check that:
+The extension does the badge and the bounce. Pop-up banners come from Gmail
+itself, so they need Gmail's own setting. Go down this list once.
 
-1. **The Gmail app is open.** It can be in the background or minimized, but
-   it has to be running: the extension reads the count from the open Gmail
-   window. Closing the window stops both the badge updates and the bounce.
-2. **You're in a different app.** macOS only bounces an app's icon when that
-   app isn't in front.
-3. **The extension is on** in `chrome://extensions`. After installing or
-   updating it, quit and reopen the Gmail app once.
+**Badge and bounce (this extension)**
 
-The icon bounces once each time your unread count goes up. Reading mail (count
-going down) never bounces it.
+- [ ] Gmail is installed as an app from Chrome and has its own Dock icon.
+- [ ] The extension is on in `chrome://extensions`.
+- [ ] You quit (⌘Q) and reopened the Gmail app after installing or updating
+      the extension.
+- [ ] The Gmail app stays open. Minimized or in the background is fine; quit is
+      not. Tip: right-click its Dock icon → **Options → Open at Login**.
 
-For a banner as well, turn on Gmail's own notifications: Gmail → ⚙️ → See all
-settings → General → **Desktop notifications** → "New mail notifications on".
+**Pop-up banners for new mail (Gmail's own feature)**
 
-## Keep it open at login (optional)
+- [ ] **Gmail setting:** in the Gmail app, ⚙️ → **See all settings** →
+      **General** → **Desktop notifications** → **New mail notifications on**
+      → **Save Changes** at the bottom of the page. This is off by default.
+- [ ] **Chrome permission:** in the Gmail app, click the icon at the left of
+      the title bar (or **⋮ → Site settings**) and set **Notifications** to
+      **Allow**.
+- [ ] **macOS permission:** System Settings → **Notifications** → find
+      **Gmail** (or **Google Chrome**) → turn on **Allow notifications** and
+      pick **Banners** or **Alerts**.
+- [ ] **Focus is off:** Focus / Do Not Disturb in Control Center hides banners.
 
-Right-click the Gmail icon in the Dock → **Options → Open at Login**.
+## FAQ
+
+**The badge doesn't show.**
+Go through the first checklist. The badge only shows on the installed Gmail
+app, not on a Gmail tab in a normal Chrome window. Make sure the Gmail app has
+the page loaded (press ⌘R in it), then wait up to 15 seconds.
+
+**The badge disappeared after a restart or a Dock change.**
+macOS clears Dock badges when the Dock restarts. The extension puts it back
+within 15 seconds, as long as the Gmail app is open.
+
+**The number doesn't match what I expect.**
+It's the Inbox unread count, the same number Gmail shows next to **Inbox** in
+its sidebar. With inbox tabs (Primary, Promotions...) Gmail counts only
+Primary. Mail that skips the inbox (filters, archived) isn't counted.
+
+**The Dock icon doesn't bounce.**
+macOS only bounces an app that isn't in front, so switch to another app first.
+It bounces once per increase in the unread count; reading mail never bounces
+it. The Gmail app must be open.
+
+**I get the bounce but no pop-up banner.**
+Banners come from Gmail, not this extension. Go through the "Pop-up banners"
+checklist; the Gmail setting is off by default.
+
+**Does it work in Brave, Edge or Arc?**
+It should work in any Chromium browser that installs web apps with their own
+Dock icon (Chrome, Brave, Edge). Arc doesn't install web apps that way.
+
+**Does it work in Safari?**
+No. Safari web apps can't run extensions.
+
+**Does it read my email?**
+No. It reads one number from the page, makes no network requests and stores
+nothing. The code is two short files in `extension/`.
+
+**Still stuck?**
+[Open an issue](https://github.com/benjaminrbarnes/gmail-dock-badge-mac/issues)
+with your browser and macOS versions.
 
 ## How it works
 
