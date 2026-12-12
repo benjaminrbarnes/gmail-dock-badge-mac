@@ -73,6 +73,11 @@ Right-click the Gmail icon in the Dock → **Options → Open at Login**.
 - The count is your Inbox unread count, the number Gmail shows next to Inbox.
 - Safari web apps aren't supported: Safari has no extension hook into them.
 
+## Feedback
+
+Found a bug, or want a feature? [Open an issue](https://github.com/benjaminrbarnes/gmail-dock-badge-mac/issues).
+Pull requests are welcome too.
+
 ## Privacy
 
 No data is collected, stored or sent. See [PRIVACY.md](PRIVACY.md).

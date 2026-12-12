@@ -34,6 +34,10 @@ Bump `version` in `extension/manifest.json` for every update.
   extension reads one number, your unread count, from the open Gmail page.
   Open source (MIT): https://github.com/benjaminrbarnes/gmail-dock-badge-mac
 
+  Found a bug or have an idea? Please open an issue on GitHub and I'll take a
+  look: https://github.com/benjaminrbarnes/gmail-dock-badge-mac/issues
+  Bug reports, feature requests and pull requests are all welcome.
+
   Not affiliated with Google. Gmail is a trademark of Google LLC.
 
 - **Icon:** `extension/icons/icon128.png`
