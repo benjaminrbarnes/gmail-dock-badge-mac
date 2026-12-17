@@ -1,6 +1,6 @@
 # Unread Dock Badge for Gmail (Mac)
 
-[![Available in the Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/unread-dock-badge-for-gma/pjfbdglilchjghcnpneggclhneohmncj)
+[![Available in the Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/pjfbdglilchjghcnpneggclhneohmncj)
 
 Turn the Gmail web app you installed from Chrome into a proper Mac mail app:
 
@@ -21,7 +21,7 @@ share → Install page as app**). Gmail now has its own Dock icon.
 
 ### 2. Install the extension
 
-**[Add to Chrome from the Chrome Web Store](https://chromewebstore.google.com/detail/unread-dock-badge-for-gma/pjfbdglilchjghcnpneggclhneohmncj)** (also works in Brave and Edge).
+**[Add to Chrome from the Chrome Web Store](https://chromewebstore.google.com/detail/pjfbdglilchjghcnpneggclhneohmncj)** (also works in Brave and Edge).
 
 Or from this repo:
 
